@@ -55,4 +55,4 @@ The leader key is `Space`, and `jk` leaves insert mode.
 
 ## Credits
 
-Based on Ripply's config, shared with permission and reworked for Linux.
+Based on [Ripply's dotfiles](https://github.com/Ripply3000/dotfiles), shared with permission and reworked for Linux. Thank you, Ripply.
